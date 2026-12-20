@@ -3,8 +3,10 @@
 
 
 ## What it is
+- The card game War, playable in a terminal or browser, built step by step to learn the Go language and a pull-request Git workflow. [README About (agent research 2026-11-04)]
+- Business: learning [README About (agent research 2026-11-04)]
+- Status: inactive since 2026-06 [README About (agent research 2026-11-04)]
 - War card game in Go — a learning project for Go fundamentals + Git workflow [GitHub description]
-- The README opens: "A command-line implementation of the card game **War**, built deliberately slowly to learn two things at once:" [README.md]
 
 ## Where it runs
 - Repo: [Mark0025/war-game](https://github.com/Mark0025/war-game) [git]
@@ -14,7 +16,6 @@
 - Files present: `go.mod`, `README.md` [repo files on GitHub]
 
 ## Unknown (no source has it yet)
-- which business it belongs to
 - where it runs, if anywhere (no Hetzner container, no deploy recorded on GitHub, no homepage)
 - how to run and test it (no package.json scripts)
 - owner seat (agent-eos has no repo or system link)
